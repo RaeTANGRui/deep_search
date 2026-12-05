@@ -426,10 +426,6 @@ pip install PyYAML
 
 ***
 
-## 许可与说明
-
-本项目为 **尚硅谷大模型技术之 DeepAgents** 课程案例代码，仅供学习参考。
-
 主要技术栈：
 
 - [LangChain](https://python.langchain.com/) 1.2.x
